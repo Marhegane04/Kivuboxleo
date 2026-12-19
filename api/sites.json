@@ -1,0 +1,84 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2026-12-19T10:10:00Z",
+  "sources": [
+    {
+      "id": "laprunellerdc_cd",
+      "name": "La Prunelle RDC (.cd)",
+      "base_url": "https://laprunellerdc.cd",
+      "api_path": "/wp-json/wp/v2/posts",
+      "rss_fallback": "https://laprunellerdc.cd/feed/",
+      "logo": "https://laprunellerdc.cd/wp-content/uploads/2025/01/favicon_laprunelle.png",
+      "language": "fr",
+      "category_default": "Actualités",
+      "enabled": true,
+      "use_embed": true,
+      "per_page": 6
+    },
+    {
+      "id": "laprunellerdc_com",
+      "name": "La Prunelle RDC (.com)",
+      "base_url": "https://laprunellerdc.com",
+      "api_path": "/wp-json/wp/v2/posts",
+      "rss_fallback": "https://laprunellerdc.com/feed/",
+      "logo": "https://laprunellerdc.com/wp-content/uploads/2023/04/cropped-logo-La-prunelle-1024x724-1-copie.jpeg",
+      "language": "fr",
+      "category_default": "Actualités",
+      "enabled": true,
+      "use_embed": true,
+      "per_page": 6
+    },
+    {
+      "id": "sveinmedia",
+      "name": "Svein Media",
+      "base_url": "https://sveinmedia.info",
+      "api_path": "/wp-json/wp/v2/posts",
+      "rss_fallback": "https://sveinmedia.info/feed/",
+      "logo": "https://sveinmedia.info/wp-content/uploads/2023/02/sveinlogo-2.png",
+      "language": "fr",
+      "category_default": "Actualités",
+      "enabled": true,
+      "use_embed": true,
+      "per_page": 6
+    },
+    {
+      "id": "estnews",
+      "name": "Est News",
+      "base_url": "https://estnews.info",
+      "api_path": "/wp-json/wp/v2/posts",
+      "rss_fallback": "https://estnews.info/feed/",
+      "logo": "https://estnews.info/wp-content/uploads/2024/08/cropped-est-logo.jpg",
+      "language": "fr",
+      "category_default": "Actualités",
+      "enabled": true,
+      "use_embed": true,
+      "per_page": 6
+    },
+    {
+      "id": "jambordc",
+      "name": "Jambordc.info",
+      "base_url": "https://jambordc.info",
+      "api_path": "/wp-json/wp/v2/posts",
+      "rss_fallback": "https://jambordc.info/feed/",
+      "logo": "https://jambordc.info/wp-content/uploads/2024/10/cropped-Jambo-logo-2-1.jpeg",
+      "language": "fr",
+      "category_default": "Actualités",
+      "enabled": true,
+      "use_embed": true,
+      "per_page": 6
+    },
+    {
+      "id": "radiomaendeleo",
+      "name": "Radio Maendeleo",
+      "base_url": "https://radiomaendeleo.org",
+      "api_path": "/wp-json/wp/v2/posts",
+      "rss_fallback": "https://radiomaendeleo.org/feed/",
+      "logo": "",
+      "language": "fr",
+      "category_default": "Actualités",
+      "enabled": true,
+      "use_embed": true,
+      "per_page": 6
+    }
+  ]
+}
