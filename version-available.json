@@ -1,0 +1,8 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "minSupportedVersionCode": 1,
+  "updateUrl": "https://votre-cdn.com/telecharger/ondelive-studio-v1.1.0.apk",
+  "releaseNotes": "Mise à jour majeure : Mode aimant (snapping), export MP3, volume par clip et défilement horizontal.",
+  "forceUpdate": false
+}
